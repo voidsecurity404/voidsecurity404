@@ -48,6 +48,28 @@ motto:  "If it's on the internet, it has an attack surface."
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
 </p>
 
+### `> ls ./projects`
+
+**🛡️ Security / Offensive**
+
+| Project | Stack | Description |
+| :-- | :-- | :-- |
+| **[🌐 Pentest Portfolio](https://voidsecurity404.github.io)** | Astro | Live web-pentest portfolio — vulnerability reports & write-ups |
+| **[osint-forge](https://github.com/voidsecurity404/osint-forge)** | Go · Wails | Desktop OSINT & recon toolkit — passive discovery, authorized scanning, CVE enrichment, report export |
+| **[google-dorker](https://github.com/voidsecurity404/google-dorker)** | Python | Passive OSINT recon — feed a domain, get ready-made Google dorks + an HTML report |
+| **[secgram](https://github.com/voidsecurity404/secgram)** `★2` | C++ | Telegram Desktop for SOC/CERT — link/file guards, APK/PDF/PE analysis, IOC, anti-delete |
+| **[secgram-android](https://github.com/voidsecurity404/secgram-android)** | Java | SecGram for Android — Telegram client with built-in security tooling |
+| **[rescuekit](https://github.com/voidsecurity404/rescuekit)** | Rust | Bootable recovery & IR toolkit — password reset, file rescue, forensics, LUKS/BitLocker/TPM checks |
+
+**⚙️ Systems / Tools**
+
+| Project | Stack | Description |
+| :-- | :-- | :-- |
+| **[spacewm](https://github.com/voidsecurity404/spacewm)** `★4` | Rust | 3D Wayland compositor written from scratch |
+| **[omaremote](https://github.com/voidsecurity404/omaremote)** `★3` | Go | Control your Omarchy machine from Telegram — a locked Mini App (screen, terminal, files, power) |
+| **[omaremote · bar plugin](https://github.com/voidsecurity404/omaremote-omarchy-plugin)** `★4` | QML | Omarchy bar widget to set up and toggle the Omaremote bot |
+| **[ytamp](https://github.com/voidsecurity404/ytamp)** | Go | Terminal YouTube music player — FFT visualizer, synced lyrics, MPRIS |
+
 ### `> git log --stats`
 
 <p align="center">
@@ -63,7 +85,7 @@ motto:  "If it's on the internet, it has an attack surface."
 </p>
 
 <p align="center">
-  <a href="https://github.com/voidsecurity404/ytamp"><img src="https://img.shields.io/badge/Featured-ytamp_·_Go_TUI_music_player-00ff9c?style=flat-square&labelColor=0d1117&logo=github" /></a>
+  <a href="https://voidsecurity404.github.io"><img src="https://img.shields.io/badge/Portfolio-voidsecurity404.github.io-00ff9c?style=flat-square&labelColor=0d1117&logo=astro&logoColor=white" /></a>
   <a href="mailto:sarvaribodullayev2000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/sarvar-ibodullayev-28b59b372/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 </p>
