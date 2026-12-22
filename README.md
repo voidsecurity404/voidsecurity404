@@ -50,25 +50,31 @@ motto:  "If it's on the internet, it has an attack surface."
 
 ### `> ls ./projects`
 
-**🛡️ Security / Offensive**
+<p align="center"><b>🛡️ &nbsp;Security / Offensive</b></p>
 
-| Project | Stack | Description |
-| :-- | :-- | :-- |
-| **[🌐 Pentest Portfolio](https://voidsecurity404.github.io)** | Astro | Live web-pentest portfolio — vulnerability reports & write-ups |
-| **[osint-forge](https://github.com/voidsecurity404/osint-forge)** | Go · Wails | Desktop OSINT & recon toolkit — passive discovery, authorized scanning, CVE enrichment, report export |
-| **[google-dorker](https://github.com/voidsecurity404/google-dorker)** | Python | Passive OSINT recon — feed a domain, get ready-made Google dorks + an HTML report |
-| **[secgram](https://github.com/voidsecurity404/secgram)** `★2` | C++ | Telegram Desktop for SOC/CERT — link/file guards, APK/PDF/PE analysis, IOC, anti-delete |
-| **[secgram-android](https://github.com/voidsecurity404/secgram-android)** | Java | SecGram for Android — Telegram client with built-in security tooling |
-| **[rescuekit](https://github.com/voidsecurity404/rescuekit)** | Rust | Bootable recovery & IR toolkit — password reset, file rescue, forensics, LUKS/BitLocker/TPM checks |
+<p align="center">
+  <a href="https://github.com/voidsecurity404/osint-forge"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=osint-forge&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="osint-forge" /></a>
+  <a href="https://github.com/voidsecurity404/google-dorker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=google-dorker&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="google-dorker" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/voidsecurity404/secgram"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=secgram&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="secgram" /></a>
+  <a href="https://github.com/voidsecurity404/secgram-android"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=secgram-android&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="secgram-android" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/voidsecurity404/rescuekit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=rescuekit&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="rescuekit" /></a>
+  <a href="https://voidsecurity404.github.io"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=voidsecurity404.github.io&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="pentest-portfolio" /></a>
+</p>
 
-**⚙️ Systems / Tools**
+<p align="center"><b>⚙️ &nbsp;Systems / Tools</b></p>
 
-| Project | Stack | Description |
-| :-- | :-- | :-- |
-| **[spacewm](https://github.com/voidsecurity404/spacewm)** `★4` | Rust | 3D Wayland compositor written from scratch |
-| **[omaremote](https://github.com/voidsecurity404/omaremote)** `★3` | Go | Control your Omarchy machine from Telegram — a locked Mini App (screen, terminal, files, power) |
-| **[omaremote · bar plugin](https://github.com/voidsecurity404/omaremote-omarchy-plugin)** `★4` | QML | Omarchy bar widget to set up and toggle the Omaremote bot |
-| **[ytamp](https://github.com/voidsecurity404/ytamp)** | Go | Terminal YouTube music player — FFT visualizer, synced lyrics, MPRIS |
+<p align="center">
+  <a href="https://github.com/voidsecurity404/spacewm"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=spacewm&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="spacewm" /></a>
+  <a href="https://github.com/voidsecurity404/omaremote"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=omaremote&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="omaremote" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/voidsecurity404/omaremote-omarchy-plugin"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=omaremote-omarchy-plugin&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="omaremote-omarchy-plugin" /></a>
+  <a href="https://github.com/voidsecurity404/ytamp"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=ytamp&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="ytamp" /></a>
+</p>
 
 ### `> git log --stats`
 
