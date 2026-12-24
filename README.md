@@ -48,34 +48,6 @@ motto:  "If it's on the internet, it has an attack surface."
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
 </p>
 
-### `> ls ./projects`
-
-<p align="center"><b>🛡️ &nbsp;Security / Offensive</b></p>
-
-<p align="center">
-  <a href="https://github.com/voidsecurity404/osint-forge"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=osint-forge&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="osint-forge" /></a>
-  <a href="https://github.com/voidsecurity404/google-dorker"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=google-dorker&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="google-dorker" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/voidsecurity404/secgram"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=secgram&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="secgram" /></a>
-  <a href="https://github.com/voidsecurity404/secgram-android"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=secgram-android&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="secgram-android" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/voidsecurity404/rescuekit"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=rescuekit&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="rescuekit" /></a>
-  <a href="https://voidsecurity404.github.io"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=voidsecurity404.github.io&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="pentest-portfolio" /></a>
-</p>
-
-<p align="center"><b>⚙️ &nbsp;Systems / Tools</b></p>
-
-<p align="center">
-  <a href="https://github.com/voidsecurity404/spacewm"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=spacewm&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="spacewm" /></a>
-  <a href="https://github.com/voidsecurity404/omaremote"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=omaremote&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="omaremote" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/voidsecurity404/omaremote-omarchy-plugin"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=omaremote-omarchy-plugin&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="omaremote-omarchy-plugin" /></a>
-  <a href="https://github.com/voidsecurity404/ytamp"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=voidsecurity404&repo=ytamp&show_owner=false&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="ytamp" /></a>
-</p>
-
 ### `> git log --stats`
 
 <p align="center">
